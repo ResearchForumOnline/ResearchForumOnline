@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">TalkToAI open-source projects</title>
+<desc id="desc">AI, research and security tools built with privacy and user control in mind.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081421"/><stop offset=".58" stop-color="#112b39"/><stop offset="1" stop-color="#0e3a3b"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b5f5ef" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>
+</defs>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+<circle cx="1055" cy="55" r="135" fill="#27d3c2" opacity=".18" filter="url(#blur)"/>
+<circle cx="830" cy="340" r="150" fill="#38bdf8" opacity=".11" filter="url(#blur)"/>
+<path d="M730 0v340M762 0v340" stroke="#b5f5ef" stroke-opacity=".08"/>
+<text x="74" y="74" fill="#83e9dc" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">TALKTOAI  /  OPEN SOURCE</text>
+<text x="70" y="159" fill="#f4fbff" font-family="Segoe UI,Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-1.5">Build useful.</text>
+<text x="70" y="220" fill="url(#glow)" font-family="Segoe UI,Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-1.5">Keep control.</text>
+<text x="74" y="270" fill="#c4d5df" font-family="Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="2">AI  ·  RESEARCH  ·  DEFENSIVE SECURITY</text>
+<g transform="translate(825 78)">
+  <circle cx="125" cy="92" r="82" fill="none" stroke="#8bf0df" stroke-opacity=".24"/>
+  <circle cx="125" cy="92" r="56" fill="#0c2532" stroke="#72e5d6" stroke-opacity=".7" stroke-width="1.5"/>
+  <circle cx="125" cy="92" r="34" fill="url(#glow)" opacity=".16"/>
+  <path d="M125 39v22M125 123v22M72 92h22M156 92h22M88 55l16 16M146 113l16 16M162 55l-16 16M104 113l-16 16" stroke="#9ef4e9" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="125" cy="92" r="12" fill="url(#glow)"/>
+  <circle cx="125" cy="10" r="4" fill="#7de8dc"/><circle cx="207" cy="92" r="4" fill="#67cfff"/><circle cx="43" cy="92" r="4" fill="#7de8dc"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">
+  <rect x="1010" y="73" width="132" height="38" rx="19" fill="#fff" fill-opacity=".07" stroke="#a6eee3" stroke-opacity=".28"/><text x="1076" y="97" fill="#dcfffa" text-anchor="middle">LOCAL AI</text>
+  <rect x="1024" y="132" width="132" height="38" rx="19" fill="#fff" fill-opacity=".07" stroke="#a6eee3" stroke-opacity=".28"/><text x="1090" y="156" fill="#dcfffa" text-anchor="middle">PRIVACY</text>
+  <rect x="1010" y="191" width="132" height="38" rx="19" fill="#fff" fill-opacity=".07" stroke="#a6eee3" stroke-opacity=".28"/><text x="1076" y="215" fill="#dcfffa" text-anchor="middle">SECURITY</text>
+</g>
+<text x="74" y="316" fill="#9fb5c1" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2">INDEPENDENT SOFTWARE  ·  NOTTINGHAM, UK</text>
+</svg>
