@@ -1,0 +1,30 @@
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Open-source AI, privacy and security projects by Shafaet Brady Hussain" width="100%">
+</p>
+
+<h1 align="center">Shafaet Brady Hussain</h1>
+<p align="center"><strong>Open-source AI · Privacy · Defensive security</strong><br>Building at <a href="https://talktoai.org">TalkToAI</a> · Nottingham, UK</p>
+<p align="center"><a href="https://huggingface.co/shafire">Hugging Face · shafire</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline?tab=repositories">Browse all repositories</a></p>
+
+## What I work on
+
+I build practical open-source software across local AI, research tools, developer workflows and defensive security. I care about clear interfaces, useful documentation and giving people control over where their data and models run.
+
+## Featured projects
+
+| Project | Focus |
+| --- | --- |
+| [ZeroThink](https://github.com/ResearchForumOnline/ZeroThink) | PHP research workbench with a DNA Lab, local genotype evidence, ancestry tools and reports. Private data stays outside the public repository. |
+| [TalkToAi-Code](https://github.com/ResearchForumOnline/TalkToAi-Code) | Cross-platform local AI for conversations and coding, with Ollama and custom provider support. |
+| [OpenZero](https://github.com/ResearchForumOnline/OpenZero) | Local-first AI node with a Gemma runtime, operator panel and consent-first browser tools. |
+| [ZERO-ONE-Desktop](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop) | Installable private AI workspace for Windows, macOS and Linux. |
+| [ZSEC-Shield](https://github.com/ResearchForumOnline/ZSEC-Shield) | Local-first antivirus and browser protection with signed data-only feeds and encrypted quarantine. |
+| [ZSEC](https://github.com/ResearchForumOnline/ZSEC) | Security-focused Linux updates and deterministic endpoint scanning, without a remote command channel. |
+
+## Find me
+
+- Website: [talktoai.org](https://talktoai.org)
+- Models: [huggingface.co/shafire](https://huggingface.co/shafire)
+- Code: [github.com/ResearchForumOnline](https://github.com/ResearchForumOnline?tab=repositories)
+
+If you try a project, feedback and focused issue reports help me make it better.
