@@ -2,7 +2,7 @@
   <img src="./assets/profile-banner.svg" alt="Open-source AI, privacy and security projects by Shafaet Brady Hussain" width="100%">
 </p>
 
-<h1 align="center">Shafaet Brady Hussain</h1>
+<h1 align="center">Shaf Brady</h1>
 <p align="center"><strong>Open-source AI · Privacy · Defensive security</strong><br>Building at <a href="https://talktoai.org">TalkToAI</a> · Nottingham, UK</p>
 <p align="center"><a href="https://huggingface.co/shafire">Hugging Face · shafire</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline?tab=repositories">Browse all repositories</a></p>
 
