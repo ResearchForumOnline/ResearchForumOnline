@@ -20,6 +20,8 @@ I publish working papers, benchmark notes, and runnable experiments on local AI 
 
 An 80-second video from TalkToAI about local AI and the freedom to run software on your own hardware.
 
+https://github.com/user-attachments/assets/6c11d733-ffe6-4605-bc6f-14646e83decd
+
 ## What I work on
 
 I build practical open-source software across local AI, research tools, developer workflows and defensive security. I care about clear interfaces, useful documentation and giving people control over where their data and models run.
