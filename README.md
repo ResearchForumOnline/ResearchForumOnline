@@ -10,6 +10,12 @@
 
 I build practical open-source software across local AI, research tools, developer workflows and defensive security. I care about clear interfaces, useful documentation and giving people control over where their data and models run.
 
+## TalkToAI for Android
+
+**Agent Zero** runs OpenZero on your phone. After a one-time model download, you can chat offline without a TalkToAI account. Keep notes and Markdown files in your personal library, and move them between devices using passphrase-encrypted backups on Android 8 or newer.
+
+**Get Agent Zero 1.5** for 64-bit Android 7 or newer. [Android site and Google Play testing updates](https://android.talktoai.org/) · [Download the signed APK](https://github.com/ResearchForumOnline/talktoai-code-android/releases/download/v1.5-android/Agent-Zero-Android-1.5.apk) · [Setup guide and release notes](https://github.com/ResearchForumOnline/talktoai-code-android)
+
 ## Featured projects
 
 | Project | Focus |
