@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Open-source AI, privacy and security projects by Shafaet Brady Hussain" width="100%">
+  <img src="./assets/profile-banner.svg" alt="TalkToAI open-source AI, privacy and security projects" width="100%">
 </p>
 
-<h1 align="center">Shaf Brady</h1>
-<p align="center"><strong>Open-source AI · Privacy · Defensive security</strong><br>Building at <a href="https://talktoai.org">TalkToAI</a> · Nottingham, UK</p>
+<h1 align="center">TalkToAI</h1>
+<p align="center"><strong>Open-source AI · Privacy · Defensive security</strong><br><a href="https://talktoai.org">TalkToAI.org</a></p>
 <p align="center"><a href="https://github.com/ResearchForumOnline/research">Research &amp; papers</a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire">Hugging Face · shafire</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline?tab=repositories">Browse all repositories</a></p>
 
 ## Research & reproducibility

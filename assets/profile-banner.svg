@@ -29,5 +29,6 @@
   <rect x="1024" y="132" width="132" height="38" rx="19" fill="#fff" fill-opacity=".07" stroke="#a6eee3" stroke-opacity=".28"/><text x="1090" y="156" fill="#dcfffa" text-anchor="middle">PRIVACY</text>
   <rect x="1010" y="191" width="132" height="38" rx="19" fill="#fff" fill-opacity=".07" stroke="#a6eee3" stroke-opacity=".28"/><text x="1076" y="215" fill="#dcfffa" text-anchor="middle">SECURITY</text>
 </g>
-<text x="74" y="316" fill="#9fb5c1" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2">INDEPENDENT SOFTWARE  ·  NOTTINGHAM, UK</text>
+<!-- Original project provenance: TalkToAi.org, Shafaet Brady Hussain, Nottingham, England. -->
+<text x="74" y="316" fill="#9fb5c1" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.2">INDEPENDENT SOFTWARE</text>
 </svg>
