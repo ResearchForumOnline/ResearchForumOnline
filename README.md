@@ -28,7 +28,7 @@ My research archive contains working papers, benchmark notes and runnable experi
 
 ## Academic and UK government engagement
 
-- **University of Melbourne and Singapore Management University.** A University of Melbourne researcher invited me to a 2024 interview about AI safety in software development, citing my Hugging Face contributions. The study team included a co-author affiliated with Singapore Management University. [Study paper](https://arxiv.org/abs/2503.19444)
+- **University of Melbourne and Singapore Management University.** I took part in a 2024 interview study about AI safety in software development after a University of Melbourne researcher contacted me about my Hugging Face contributions. The study paper lists co-authors affiliated with Singapore Management University and Purdue University. [Study paper](https://arxiv.org/abs/2503.19444)
 - **University of Nottingham.** I demonstrated my work to a researcher in the School of Computer Science and agreed to help scope a website for the research group. [School research groups](https://www.nottingham.ac.uk/computerscience/research/research-groups.aspx)
 - **University of Chicago.** I spoke with a member of the Polsky Center team in June 2026 about possible routes for my AI and security work. [Polsky Center and Duality](https://news.uchicago.edu/story/quantum-startup-accelerator-duality-polsky-center-chicago-quantum-exchange)
 - **UK Ministry of Defence.** Defence BattleLab requested a technical brief on my ZMath and ZeroThink work. The Defence Office for Small Business Growth also pointed me towards UK defence innovation routes. [Defence BattleLab](https://www.gov.uk/government/news/new-defence-battlelab-to-drive-innovation)
