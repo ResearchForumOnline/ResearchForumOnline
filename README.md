@@ -13,7 +13,8 @@ I build AI tools people can run on their own machines and publish the code, test
 | What you can do | Where to start |
 | --- | --- |
 | Run a local coding agent with Ollama or another provider | [TalkToAi Code](https://github.com/ResearchForumOnline/TalkToAi-Code) · [Downloads](https://github.com/ResearchForumOnline/TalkToAi-Code/releases) |
-| Build a literature outline from traceable source notes | [Paper Creator Research Demo](https://github.com/ResearchForumOnline/paper-creator-research-demo) |
+| See how duplicate sources and missing locators change counts | [Evidence Ledger Audit](https://github.com/ResearchForumOnline/research/tree/main/artifacts/evidence-ledger-audit-2026) |
+| Compare spiral patterns in your browser | [Phyllotaxis Explorer](https://talktoai.org/tools/phyllotaxis/) |
 | Reproduce a calculation or use a tested example in teaching | [Research quick start](https://github.com/ResearchForumOnline/research/blob/main/docs/START_HERE.md) |
 
 ## Research & reproducibility
@@ -29,7 +30,7 @@ My research archive contains working papers, benchmark notes and runnable experi
 ## Academic and UK government engagement
 
 - **University of Melbourne and Singapore Management University.** I took part in a 2024 interview study about AI safety in software development after a University of Melbourne researcher contacted me about my Hugging Face contributions. The study paper lists co-authors affiliated with Singapore Management University and Purdue University. [Study paper](https://arxiv.org/abs/2503.19444)
-- **University of Nottingham.** I demonstrated my work to a researcher in the School of Computer Science and agreed to help scope a website for the research group. [School research groups](https://www.nottingham.ac.uk/computerscience/research/research-groups.aspx)
+- **University of Nottingham.** I demonstrated my research tooling to a researcher in the School of Computer Science and took part in research group discussions. [School research groups](https://www.nottingham.ac.uk/computerscience/research/research-groups.aspx)
 - **University of Chicago.** I spoke with a member of the Polsky Center team in June 2026 about possible routes for my AI and security work. [Polsky Center and Duality](https://news.uchicago.edu/story/quantum-startup-accelerator-duality-polsky-center-chicago-quantum-exchange)
 - **UK Ministry of Defence.** Defence BattleLab requested a technical brief on my ZMath and ZeroThink work. The Defence Office for Small Business Growth also pointed me towards UK defence innovation routes. [Defence BattleLab](https://www.gov.uk/government/news/new-defence-battlelab-to-drive-innovation)
 - **UK Government.** The Minister for Artificial Intelligence replied through my MP in November 2026, acknowledged the progress I had shared and outlined national AI and quantum support programmes. [Minister for Artificial Intelligence](https://www.gov.uk/government/people/kanishka-narayan)
