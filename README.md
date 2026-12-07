@@ -39,6 +39,7 @@ I build practical open-source software across local AI, research tools, develope
 
 ## Find me
 
+- Support the work: [GitHub Sponsors](https://github.com/sponsors/ResearchForumOnline)
 - Website: [talktoai.org](https://talktoai.org)
 - Models: [huggingface.co/shafire](https://huggingface.co/shafire)
 - Code: [github.com/ResearchForumOnline](https://github.com/ResearchForumOnline?tab=repositories)
