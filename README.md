@@ -2,13 +2,23 @@
   <img src="./assets/profile-banner.svg" alt="TalkToAI open-source AI, privacy and security projects" width="100%">
 </p>
 
-<h1 align="center">TalkToAI</h1>
-<p align="center"><strong>Open-source AI · Privacy · Defensive security</strong><br><a href="https://talktoai.org">TalkToAI.org</a></p>
-<p align="center"><a href="https://github.com/ResearchForumOnline/research">Research &amp; papers</a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire">Hugging Face · shafire</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline?tab=repositories">Browse all repositories</a></p>
+<h1 align="center">Shafaet Brady Hussain · TalkToAI</h1>
+<p align="center"><strong>Independent software developer and researcher in Nottingham, UK</strong><br>Local AI · Software reliability · Reproducible research</p>
+<p align="center"><a href="https://github.com/ResearchForumOnline/research">Research &amp; papers</a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire">Hugging Face · shafire</a> &nbsp;·&nbsp; <a href="https://github.com/sponsors/ResearchForumOnline">Sponsor my work</a></p>
+
+I build AI tools people can run on their own machines and publish the code, test fixtures and research notes others can use to check the work. If you are evaluating a local model, exploring how a coding agent uses tools or looking for a classroom research example, start here.
+
+## Try the work
+
+| What you can do | Where to start |
+| --- | --- |
+| Run a local coding agent with Ollama or another provider | [TalkToAi Code](https://github.com/ResearchForumOnline/TalkToAi-Code) · [Downloads](https://github.com/ResearchForumOnline/TalkToAi-Code/releases) |
+| Build a literature outline from traceable source notes | [Paper Creator Research Demo](https://github.com/ResearchForumOnline/paper-creator-research-demo) |
+| Reproduce a calculation or use a tested example in teaching | [Research quick start](https://github.com/ResearchForumOnline/research/blob/main/docs/START_HERE.md) |
 
 ## Research & reproducibility
 
-I publish working papers, benchmark notes, and runnable experiments on local AI and computing. The research archive links the papers to their source code, test data where available, and instructions for reproducing results.
+My research archive contains working papers, benchmark notes and runnable experiments. Each example explains what you can reproduce and which claims still need testing.
 
 **[Explore the research repository](https://github.com/ResearchForumOnline/research)** · [Browse the paper catalog](https://github.com/ResearchForumOnline/research/blob/main/docs/OPEN_RESEARCH.md) · [Read the benchmark notes](https://github.com/ResearchForumOnline/research/blob/main/BENCHMARKS.md)
 
@@ -16,9 +26,13 @@ I publish working papers, benchmark notes, and runnable experiments on local AI 
 - [Reversible code improvement](https://github.com/ResearchForumOnline/research/blob/main/papers/reversible-recursive-agent-improvement-2026.md) describes how to test proposed code changes in an isolated copy before applying them.
 - [Offline circuit research protocol](https://github.com/ResearchForumOnline/research/tree/main/artifacts/offline-circuit-protocol-1.0) includes a four-qubit example with synthetic fixtures and local verification.
 
-## What I work on
+## Academic and UK government engagement
 
-I build practical open-source software across local AI, research tools, developer workflows and defensive security. I care about clear interfaces, useful documentation and giving people control over where their data and models run.
+- **University of Melbourne and Singapore Management University.** A University of Melbourne researcher invited me to a 2024 interview about AI safety in software development, citing my Hugging Face contributions. The study team included a co-author affiliated with Singapore Management University. [Study paper](https://arxiv.org/abs/2503.19444)
+- **University of Nottingham.** I demonstrated my work to a researcher in the School of Computer Science and agreed to help scope a website for the research group. [School research groups](https://www.nottingham.ac.uk/computerscience/research/research-groups.aspx)
+- **University of Chicago.** I spoke with a member of the Polsky Center team in June 2026 about possible routes for my AI and security work. [Polsky Center and Duality](https://news.uchicago.edu/story/quantum-startup-accelerator-duality-polsky-center-chicago-quantum-exchange)
+- **UK Ministry of Defence.** Defence BattleLab requested a technical brief on my ZMath and ZeroThink work. The Defence Office for Small Business Growth also pointed me towards UK defence innovation routes. [Defence BattleLab](https://www.gov.uk/government/news/new-defence-battlelab-to-drive-innovation)
+- **UK Government.** The Minister for Artificial Intelligence replied through my MP in November 2026, acknowledged the progress I had shared and outlined national AI and quantum support programmes. [Minister for Artificial Intelligence](https://www.gov.uk/government/people/kanishka-narayan)
 
 ## TalkToAI for Android
 
@@ -36,12 +50,14 @@ I build practical open-source software across local AI, research tools, develope
 | [ZERO-ONE-Desktop](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop) | Installable private AI workspace for Windows, macOS and Linux. |
 | [ZSEC-Shield](https://github.com/ResearchForumOnline/ZSEC-Shield) | Local-first antivirus and browser protection with signed data-only feeds and encrypted quarantine. |
 | [ZSEC](https://github.com/ResearchForumOnline/ZSEC) | Security-focused Linux updates and deterministic endpoint scanning, without a remote command channel. |
+| [FreeWebPanel](https://github.com/ResearchForumOnline/FreeWebPanel/tree/main/experimental/api-simulator) | Local browser demo for simulated hosting requests. |
+| [Disk Audit](https://github.com/ResearchForumOnline/Disk-Audit) | Read-only directory size reports in Python. |
+| [ZeroTrade Offline](https://github.com/ResearchForumOnline/ZeroTrade-Offline) | Offline risk-rule examples and replay summaries. |
 
-## Find me
+## Work with me or support the work
 
-- Support the work: [GitHub Sponsors](https://github.com/sponsors/ResearchForumOnline)
-- Website: [talktoai.org](https://talktoai.org)
-- Models: [huggingface.co/shafire](https://huggingface.co/shafire)
-- Code: [github.com/ResearchForumOnline](https://github.com/ResearchForumOnline?tab=repositories)
+I welcome independent reproductions, classroom use and conversations about evaluating local AI tools. If you try a project, a report with the version and what you observed helps me improve it. [Research issues](https://github.com/ResearchForumOnline/research/issues)
 
-If you try a project, feedback and focused issue reports help me make it better.
+Sponsorship helps me maintain the software, rerun public benchmarks and keep the examples usable. [Sponsor on GitHub](https://github.com/sponsors/ResearchForumOnline)
+
+[TalkToAI.org](https://talktoai.org) · [Hugging Face](https://huggingface.co/shafire) · [All repositories](https://github.com/ResearchForumOnline?tab=repositories)
