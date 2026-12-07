@@ -16,12 +16,6 @@ I publish working papers, benchmark notes, and runnable experiments on local AI 
 - [Reversible code improvement](https://github.com/ResearchForumOnline/research/blob/main/papers/reversible-recursive-agent-improvement-2026.md) describes how to test proposed code changes in an isolated copy before applying them.
 - [Offline circuit research protocol](https://github.com/ResearchForumOnline/research/tree/main/artifacts/offline-circuit-protocol-1.0) includes a four-qubit example with synthetic fixtures and local verification.
 
-### TalkToAI Code · Freedom Software Research
-
-An 80-second video from TalkToAI about local AI and the freedom to run software on your own hardware.
-
-https://github.com/user-attachments/assets/6c11d733-ffe6-4605-bc6f-14646e83decd
-
 ## What I work on
 
 I build practical open-source software across local AI, research tools, developer workflows and defensive security. I care about clear interfaces, useful documentation and giving people control over where their data and models run.
