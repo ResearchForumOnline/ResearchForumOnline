@@ -34,6 +34,7 @@ My research archive contains working papers, benchmark notes and runnable experi
 - **University of Chicago.** I spoke with a member of the Polsky Center team in June 2026 about possible routes for my AI and security work. [Polsky Center and Duality](https://news.uchicago.edu/story/quantum-startup-accelerator-duality-polsky-center-chicago-quantum-exchange)
 - **UK Ministry of Defence.** Defence BattleLab requested a technical brief on my ZMath and ZeroThink work. The Defence Office for Small Business Growth also pointed me towards UK defence innovation routes. Also was approved in 2026 for Constellia supplier marketplace for UK Gov & MOD bidding not a job or paying contract. [Defence BattleLab](https://www.gov.uk/government/news/new-defence-battlelab-to-drive-innovation)
 - **UK Government.** The Minister for Artificial Intelligence replied through my MP in November 2026, acknowledged the progress I had shared and outlined national AI and quantum support programmes. [Minister for Artificial Intelligence](https://www.gov.uk/government/people/kanishka-narayan)
+- **There are more universities and famous orgs but some i am not allowed to speak about without permission, and did not do enough with some uni's to call it real collab or meetings so did not mention them.   
 
 ## TalkToAI for Android
 
