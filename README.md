@@ -22,17 +22,17 @@ Download OpenZero once, switch to aeroplane mode and try an offline conversation
 
 ### Qwen4 35B A3B · TalkToAi Code Research v2
 
-I fine-tuned Research v2 to choose tools, pass the right arguments and use the results. In my 20-case tool test, **v2 passed 19 cases on Windows and 19 on Kaggle**. The AtomicChat base passed 14 and 15 respectively. Both runs used the same questions.
+I fine-tuned Research v2 to choose tools, pass the right arguments and use the results. In my 20-case tool test, **v2 passed 19 cases on Windows and 19 on Kaggle**. The TalkToAi Runtime Edition with AtomicChat weights passed 14 and 15 respectively. Both runs used the same questions.
 
 **To run it locally**, open **Models → Recommended** in TalkToAi Code and choose **Research v2**. The merged weights come in one 31.34 GB GGUF file. For a smaller download, try OpenZero 1.7B at about 1.1 GB.
 
-[Model card, test results & checksum](https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF) · [All my models](https://huggingface.co/shafire) · [Public datasets](https://github.com/ResearchForumOnline/research-datasets)
+[Read the paired evaluation](https://github.com/ResearchForumOnline/research/blob/main/papers/talktoai-qwen4-paired-evaluation-1.0.md) · [Model card, test results & checksum](https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF) · [All my models](https://huggingface.co/shafire) · [Public datasets](https://github.com/ResearchForumOnline/research-datasets)
 
 ## Zero Boundary Algebra
 
 Imagine flipping a switch twice. It ends up where it started. A log that only saves its final position loses both actions. **Zero Boundary Algebra** studies how a system can return to the same state and still retain a record of the path it took.
 
-[Read the formal specification](https://github.com/ResearchForumOnline/research/blob/main/papers/zero-boundary-algebra-formal-specification-1.1.md) · [Explore cycle memory](https://github.com/ResearchForumOnline/research/blob/main/papers/zba-boundary-completion-cycle-memory-0.1.md) · [Test reset compatibility](https://github.com/ResearchForumOnline/research/tree/main/artifacts/zba-reset-compatibility-0.1)
+[Read the formal specification](https://github.com/ResearchForumOnline/research/blob/main/papers/zero-boundary-algebra-formal-specification-1.1.md) · [Explore cycle memory](https://github.com/ResearchForumOnline/research/blob/main/papers/zba-boundary-completion-cycle-memory-0.1.md) · [When a second reset changes the verdict](https://github.com/ResearchForumOnline/research/blob/main/papers/zba-phase-reset-0.1.md) · [Test reset compatibility](https://github.com/ResearchForumOnline/research/tree/main/artifacts/zba-reset-compatibility-0.1)
 
 <details>
 <summary><strong>Run the reference checks yourself with Python 3.11+</strong></summary>
