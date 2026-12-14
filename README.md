@@ -11,6 +11,15 @@ I build AI tools you can run on your own computer. Much of my maths and software
 
 **When an agent says it did something, how can you tell what actually happened?**
 
+## Bring me one task your team needs AI to get right
+
+I build TalkToAi Code and OpenZero. With a non-sensitive sample project, I can show you what runs locally, which tools the agent calls and how to check its answer. [Request a demo](https://talktoai.org/about/#supplier-history).
+
+**Supplier history · 2026**  
+In 2026, my company QUANTUMENCRYPTION1 LTD signed a supplier agreement with Constellia and was accepted onto its NVfI Marketplace for UK Ministry of Defence and wider government opportunities. I later withdrew because funding wasn’t available. No paid government order resulted.
+
+[How Constellia’s NVfI framework works](https://www.constellia.com/solutions/public-sector-solutions/nvfi/)
+
 ## Try TalkToAI
 
 **[TalkToAi Code](https://github.com/ResearchForumOnline/TalkToAi-Code)** · [Microsoft Store](https://apps.microsoft.com/detail/9PPGFB30SHD9) · [Windows, macOS & Linux](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest)
@@ -83,7 +92,7 @@ These are my personal accounts of conversations and correspondence. The links gi
 - **University of Melbourne.** In 2024 I participated in an interview study on AI failures in software development after a researcher contacted me about my Hugging Face work. The [paper](https://arxiv.org/abs/2503.19444) includes co-authors from Singapore Management University and Purdue University.
 - **University of Nottingham.** I demonstrated my research tools to a researcher in the [School of Computer Science](https://www.nottingham.ac.uk/computerscience/research/research-groups.aspx) and joined research group discussions.
 - **University of Chicago.** In June 2026 I spoke with a member of the [Polsky Center](https://news.uchicago.edu/story/quantum-startup-accelerator-duality-polsky-center-chicago-quantum-exchange) team about possible routes for my AI and security work.
-- **UK Ministry of Defence.** [Defence BattleLab](https://www.gov.uk/government/news/new-defence-battlelab-to-drive-innovation) requested a technical brief on ZMath and ZeroThink. The Defence Office for Small Business Growth also pointed me towards innovation programmes. In 2026 Constellia approved my supplier marketplace application. That lets me bid for opportunities and carries no contract award.
+- **UK Ministry of Defence.** [Defence BattleLab](https://www.gov.uk/government/news/new-defence-battlelab-to-drive-innovation) requested a technical brief on ZMath and ZeroThink. The Defence Office for Small Business Growth also pointed me towards innovation programmes.
 - **UK government.** In November 2026 the [Minister for Artificial Intelligence](https://www.gov.uk/government/people/kanishka-narayan) replied through my MP about my work and outlined national AI and quantum support programmes.
 
 </details>
