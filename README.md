@@ -4,6 +4,7 @@
 
 <h1 align="center">Shafaet Brady Hussain · TalkToAI</h1>
 <p align="center">Independent software developer and researcher in Nottingham, UK</p>
+<p align="center">Strangers download my algebra verifier and run it. Strangers run my models every thirty seconds, around the clock worldwide.</p> 
 <p align="center"><a href="https://orcid.org/0009-0003-3420-7544">ORCID iD 0009-0003-3420-7544</a> · <a href="https://talktoai.org/research/">TalkToAi research</a></p>
 <p align="center"><a href="https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest"><strong>Download TalkToAi Code</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF"><strong>Research v2 on Hugging Face</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/research"><strong>Research &amp; papers</strong></a></p>
 
