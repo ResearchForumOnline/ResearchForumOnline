@@ -1,12 +1,23 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="TalkToAI open-source AI, privacy and security projects" width="100%">
+  <a href="https://huggingface.co/shafire/SpectraMind-Q"><img src="./assets/spectramind-q-qwen4-35b-a3b-gguf.png" alt="SpectraMind Q · Qwen4 35B-A3B · one GGUF for local research" width="100%"></a>
 </p>
 
 <h1 align="center">Shafaet Brady Hussain · TalkToAI</h1>
 <p align="center">Independent software developer and researcher in Nottingham, UK</p>
-<p align="center">Strangers download my algebra verifier and run it. Strangers run my models every thirty seconds, around the clock worldwide.</p> 
 <p align="center"><a href="https://orcid.org/0009-0003-3420-7544">ORCID iD 0009-0003-3420-7544</a> · <a href="https://talktoai.org/research/">TalkToAi research</a></p>
-<p align="center"><a href="https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest"><strong>Download TalkToAi Code</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF"><strong>Research v2 on Hugging Face</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/research"><strong>Research &amp; papers</strong></a></p>
+<p align="center"><a href="https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true"><strong>Download SpectraMind Q · 30.13 GB</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire/SpectraMind-Q">Model card</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/research">Research &amp; papers</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest">TalkToAi Code</a></p>
+
+## SpectraMind Q · my flagship research model
+
+**[SpectraMind Q](https://huggingface.co/shafire/SpectraMind-Q) is my top pick for local research and quantum maths.** I built it on Qwen4 35B-A3B. It runs offline from **one GGUF file** with the weights, tokenizer and chat template built in.
+
+On a 41-question retest, Q passed **40/41**. It solved every question that TalkToAi Code Research v2 got right, plus seven more. On the transfer set, Q edged ahead **33/39 to 32/39**. [See the scores and limitations](https://github.com/ResearchForumOnline/research/blob/main/BENCHMARKS.md#spectramind-q).
+
+Open `SpectraMind-Q-UD-IQ3_S.gguf` in a [llama.cpp](https://github.com/ggml-org/llama.cpp) build with `qwen4exp` support and keep the embedded chat template enabled. The [optional Windows Research Lab](https://huggingface.co/shafire/SpectraMind-Q/blob/main/qlab.md) adds nine maths calculators and dual-key encryption for saved notebooks.
+
+[Read the Q preprint](https://doi.org/10.5281/zenodo.25257241) · [Request a research evaluation](https://huggingface.co/shafire/SpectraMind-Q/discussions/new) · [All my models](https://huggingface.co/shafire)
+
+---
 
 I build AI tools you can run on your own computer. Much of my maths and software research starts with the same question.
 
@@ -30,14 +41,6 @@ Open **AI Person** and ask “Zero, check the latest build for TalkToAi Code.”
 **[Agent Zero for Android](https://github.com/ResearchForumOnline/talktoai-code-android)** · [Latest APK](https://github.com/ResearchForumOnline/talktoai-code-android/releases/latest) · [Setup](https://android.talktoai.org/)
 
 Download OpenZero once, switch to aeroplane mode and try an offline conversation. Add your own notes to the library.
-
-### Qwen4 35B A3B · TalkToAi Code Research v2
-
-I fine-tuned Research v2 to choose tools, pass the right arguments and use the results. In my 20-case tool test, **v2 passed 19 cases on Windows and 19 on Kaggle**. The TalkToAi Runtime Edition with AtomicChat weights passed 14 and 15 respectively. Both runs used the same questions.
-
-**To run it locally**, open **Models → Recommended** in TalkToAi Code and choose **Research v2**. The merged weights come in one 31.34 GB GGUF file. For a smaller download, try OpenZero 1.7B at about 1.1 GB.
-
-[Read the paired evaluation](https://github.com/ResearchForumOnline/research/blob/main/papers/talktoai-qwen4-paired-evaluation-1.0.md) · [Model card, test results & checksum](https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF) · [All my models](https://huggingface.co/shafire) · [Public datasets](https://github.com/ResearchForumOnline/research-datasets)
 
 ## Zero Boundary Algebra
 
@@ -67,7 +70,7 @@ The reference run tests three properties across 144 states, accepts a six-record
 - **[Offline circuit simulator](https://github.com/ResearchForumOnline/research/tree/main/artifacts/offline-circuit-protocol-1.0)** · Compare expected and simulated outcomes for ten circuits.
 - **[Phyllotaxis Explorer](https://talktoai.org/tools/phyllotaxis/)** · Change the angle between successive points and watch new spirals appear in your browser.
 
-[Teaching examples](https://github.com/ResearchForumOnline/research/blob/main/docs/START_HERE.md) · [Paper catalogue](https://github.com/ResearchForumOnline/research/blob/main/docs/OPEN_RESEARCH.md) · [Benchmark notes](https://github.com/ResearchForumOnline/research/blob/main/BENCHMARKS.md)
+[Public datasets from earlier projects](https://github.com/ResearchForumOnline/research-datasets) · [Teaching examples](https://github.com/ResearchForumOnline/research/blob/main/docs/START_HERE.md) · [Paper catalogue](https://github.com/ResearchForumOnline/research/blob/main/docs/OPEN_RESEARCH.md) · [Benchmark notes](https://github.com/ResearchForumOnline/research/blob/main/BENCHMARKS.md)
 
 <details>
 <summary><strong>More projects · local AI, privacy and developer tools</strong></summary>
