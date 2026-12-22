@@ -4,7 +4,7 @@
 
 <h1 align="center">Shafaet Brady Hussain · TalkToAI</h1>
 <h1 align="center">Inventor of ZBA, V14 Binary, ZMath Code</h1>
-<p align="center">Independent software developer and researcher in Nottingham, UK</p>
+<p align="center">Independent software developer and AI tech quantum researcher in Nottingham, UK</p>
 <p align="center"><a href="https://orcid.org/0009-0003-3420-7544">ORCID iD 0009-0003-3420-7544</a> · <a href="https://talktoai.org/research/">TalkToAi research</a></p>
 <p align="center"><a href="https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true"><strong>Download SpectraMind Q · 30.13 GB</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire/SpectraMind-Q">Model card</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/research">Research &amp; papers</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest">TalkToAi Code</a></p>
 
