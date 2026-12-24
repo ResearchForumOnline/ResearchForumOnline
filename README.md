@@ -8,9 +8,11 @@
 <p align="center"><a href="https://orcid.org/0009-0003-3420-7544">ORCID iD 0009-0003-3420-7544</a> · <a href="https://talktoai.org/research/">TalkToAi research</a></p>
 <p align="center"><a href="https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true"><strong>Download SpectraMind Q · 30.13 GB</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire/SpectraMind-Q">Model card</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/research">Research &amp; papers</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest">TalkToAi Code</a></p>
 
+**[ZMath licence for all my original published work](https://github.com/ResearchForumOnline/ZMath/blob/main/LICENSE)** · I grant the UK Government, Ministry of Defence and UK Armed Forces free worldwide use for official purposes. Existing open-source licences stay in force, including [Apache 2.0 for ZMath Code](https://github.com/ResearchForumOnline/ZMath-Code/blob/main/LICENSE).
+
 > **[No use by Anthropic or Claude](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)**
 >
-> Please keep my research, code and data out of Claude and Anthropic’s training and evaluation datasets. Existing licences still apply.
+> Please keep my research, code and data out of Claude and Anthropic’s training and evaluation datasets. This is a voluntary request wherever use is already permitted.
 
 ## SpectraMind Q · my flagship research model
 
