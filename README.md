@@ -8,6 +8,10 @@
 <p align="center"><a href="https://orcid.org/0009-0003-3420-7544">ORCID iD 0009-0003-3420-7544</a> · <a href="https://talktoai.org/research/">TalkToAi research</a></p>
 <p align="center"><a href="https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true"><strong>Download SpectraMind Q · 30.13 GB</strong></a> &nbsp;·&nbsp; <a href="https://huggingface.co/shafire/SpectraMind-Q">Model card</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/research">Research &amp; papers</a> &nbsp;·&nbsp; <a href="https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest">TalkToAi Code</a></p>
 
+> **[No use by Anthropic or Claude](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)**
+>
+> Please keep my research, code and data out of Claude and Anthropic’s training and evaluation datasets. Existing licences still apply.
+
 ## SpectraMind Q · my flagship research model
 
 **[SpectraMind Q](https://huggingface.co/shafire/SpectraMind-Q) is my top pick for local research and quantum maths.** I built it on Qwen4 35B-A3B. It runs offline from **one GGUF file** with the weights, tokenizer and chat template built in.
